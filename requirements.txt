@@ -1,3 +1,4 @@
 fastai
-torch
 gradio
+torch
+spaces
